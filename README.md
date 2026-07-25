@@ -2,7 +2,7 @@
 
 > “Let the body tell the prosthesis what to do, not the other way around.” — Joe M.
 
-**mojo-foot** is a high-comfort, open-source prosthetic foot built on a simple assumption: the residual limb is still a living leg, and it should be allowed to do its job. We are kid-focused, physics-driven, and baggage-free. 
+**mojo-foot** Our Mojo foot is a flat, flexible foot that is fully scalable and tunable for all kids, from toddlers through adolescence. Like all our designs, it is low-cost, appropriate tech made from accessible materials with basic tools. 
 
 ## 🌟 The UX & Design Philosophy
 Traditional Orthotics & Prosthetics (O&P) lower-leg design operates on the assumption that the residual limb is essentially a piece of lumber. They ignore that the limb actively enables standing, walking, and running. It has moving muscles, ligaments, tendons, circulating blood, nerves, skin, and structural bone. A rigid, encasing traditional prosthesis forces the human leg to actively fight against it—restricting movement, irritating skin, and cutting off blood flow.
